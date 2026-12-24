@@ -15,9 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - run: rm -rf app && unzip -o NOC.zip
+
       - uses: actions/setup-java@v4
         with:
-              - run: rm -rf app && unzip -o NOC.zip
           distribution: temurin
           java-version: "17"
 
@@ -25,14 +26,10 @@ jobs:
         with:
           gradle-version: "8.11.1"
 
-      - name: Show project files
-        run: ls -la
-
       - name: Build debug APK
         run: gradle assembleDebug --stacktrace
 
       - name: Upload APK
-        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: NOC-debug
