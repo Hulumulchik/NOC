@@ -1,15 +1,13 @@
 # NOC — Nothing Oversized Clock
 
-Early Android preview app for an iOS 26-inspired oversized lock-screen clock.
-
-## Current scope
-- Live clock preview
-- Digit stretch, clock scale and glass-opacity controls
-- Offline rendering; no permissions or background service
-- GitHub Actions workflow to build a debug APK
-
-## Important limitation
-This app is currently a standalone preview, not a native Android/Nothing lock-screen clock provider. Android's SystemUI clock plugin interface is not a public third-party SDK on production devices. Native lock-screen integration requires OEM support/signing or an official API from Nothing.
+Android visual prototype for the NOC oversized lock-screen clock concept.
 
 ## Build
-Run the **Build NOC APK** workflow from the Actions tab. The debug APK is published as the `NOC-debug-apk` artifact.
+
+The GitHub Actions workflow builds a debug APK on pushes to `main` or when manually started from the Actions tab.
+
+APK output: `app/build/outputs/apk/debug/app-debug.apk`.
+
+## Important limitation
+
+This is a standalone visual preview app. It does **not** register as a selectable native Nothing OS lock-screen clock. A third-party native clock provider requires OEM/SystemUI privileges that ordinary sideloaded apps do not have.

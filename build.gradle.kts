@@ -4,14 +4,16 @@ plugins {
 }
 
 android {
-    namespace = "com.noc.clock"
+    namespace = "com.hulumulchik.noc"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.noc.clock"
-        minSdk = 29
+        applicationId = "com.hulumulchik.noc"
+        minSdk = 26
         targetSdk = 36
         versionCode = 1
-        versionName = "0.1-preview"
+        versionName = "0.1.0"
     }
 }
+
+kotlin { jvmToolchain(17) }
