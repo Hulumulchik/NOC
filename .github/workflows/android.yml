@@ -17,6 +17,7 @@ jobs:
 
       - uses: actions/setup-java@v4
         with:
+              - run: rm -rf app && unzip -o NOC.zip
           distribution: temurin
           java-version: "17"
 
